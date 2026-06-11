@@ -1,0 +1,400 @@
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 50px;
+  background: #0f172a;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.topbar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.top-left span {
+  margin-right: 20px;
+}
+
+.top-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.top-right a {
+  color: #c7c2c2;
+  text-decoration: none;
+}
+
+.apply-btn {
+  background: #17e083;
+  border: none;
+  padding: 6px 14px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* 🔽 NAVBAR */
+
+ /* .main-navbar {
+  background: white;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+} 
+  */
+/* 
+.main-navbar {
+  background: white;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+
+  transition: all 0.3s ease;
+} */
+
+ .main-navbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+
+  transition: all 0.3s ease;
+  padding: 12px 0;
+} 
+ 
+.main-navbar.scrolled {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 8px 0;
+} 
+
+
+/* .top-left span {
+  margin-right: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+} */
+
+.nav-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.nav-icons svg:hover {
+  color: orange;
+  transform: scale(1.2);
+  transition: 0.3s;
+}
+
+.logo {
+  width: 130px;
+  transition: 0.3s ease;
+}
+
+.main-navbar.scrolled .logo {
+  width: 110px;
+}
+
+/* RIGHT ICONS */
+.nav-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 18px;
+}
+
+/* DROPDOWN */
+.custom-dropdown .dropdown-menu {
+  width: 280px;
+  padding: 20px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+/* GRID */
+.dropdown-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* LINKS */
+.dropdown-grid a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.dropdown-grid a:hover {
+  background: #e6ffe6;
+  color: green;
+  transform: translateX(5px);
+}
+
+/* IMAGE */
+.dropdown-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* 🔥 NESTED DROPDOWN */
+.nested-dropdown {
+  position: relative;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nested-dropdown span {
+  display: block;
+  font-weight: 500;
+}
+
+/* FLEX DROPDOWN */
+.dropdown-flex {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.dropdown-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 160px;
+}
+
+/* RIGHT SIDE IMAGE */
+.dropdown-right img {
+  width: 180px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* DROPDOWN WIDTH INCREASE */
+.custom-dropdown .dropdown-menu {
+  width: 400px;  /* bigger width */
+  padding: 20px;
+}
+
+/* INNER MENU */
+.nested-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 200px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  display: none;
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.15);
+}
+
+
+/* SHOW */
+.nested-dropdown:hover .nested-menu {
+  display: block;
+}
+
+/* INNER LINKS */
+.nested-menu a {
+  display: block;
+  padding: 8px;
+  text-decoration: none;
+  color: #333;
+}
+
+.nested-menu a:hover {
+  background: #e6ffe6;
+  color: green;
+}
+
+/* ANIMATION */
+.dropdown-menu {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   🔹 EXTRA LARGE (1400px+)
+========================= */
+@media (min-width: 1400px) {
+  .topbar {
+    padding: 20px 80px;
+  }
+
+  .main-navbar {
+    padding: 20px 0;
+  }
+}
+
+/* =========================
+   🔹 LARGE (1200px - 1399px)
+========================= */
+@media (max-width: 1399px) {
+  .topbar {
+    padding: 18px 40px;
+    font-size: 18px;
+  }
+
+  .dropdown-right img {
+    width: 160px;
+  }
+}
+
+/* =========================
+   🔹 LAPTOP (992px - 1199px)
+========================= */
+@media (max-width: 1199px) {
+  .topbar {
+    padding: 15px 25px;
+    font-size: 16px;
+  }
+
+  .logo {
+    width: 100px;
+  }
+
+  .dropdown-right img {
+    width: 140px;
+  }
+
+  .custom-dropdown .dropdown-menu {
+    width: 320px;
+  }
+}
+
+/* =========================
+   🔹 TABLET (768px - 991px)
+========================= */
+@media (max-width: 991px) {
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .top-left,
+  .top-right {
+    justify-content: center;
+  }
+
+  .nav-icons {
+    margin-top: 10px;
+  }
+
+  .dropdown-flex {
+    flex-direction: column;
+  }
+
+  .dropdown-right img {
+    width: 100%;
+  }
+
+  .custom-dropdown .dropdown-menu {
+    width: 100%;
+  }
+
+  .dropdown-grid {
+    flex-direction: column;
+  }
+}
+
+/* =========================
+   🔹 MOBILE (576px - 767px)
+========================= */
+@media (max-width: 767px) {
+  .topbar {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 90px;
+  }
+
+  .nav-icons {
+    font-size: 16px;
+    gap: 10px;
+  }
+
+  .dropdown-left {
+    width: 100%;
+  }
+
+  .nested-menu {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  .nested-dropdown:hover .nested-menu {
+    display: block;
+  }
+}
+
+/* =========================
+   🔹 SMALL MOBILE (0px - 575px)
+========================= */
+@media (max-width: 575px) {
+  .topbar {
+    flex-direction: column;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .top-left span {
+    margin-right: 10px;
+  }
+
+  .main-navbar {
+    padding: 10px 0;
+  }
+
+  .logo {
+    width: 80px;
+  }
+
+  .nav-icons {
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  .dropdown-flex {
+    gap: 10px;
+  }
+
+  .custom-dropdown .dropdown-menu {
+    padding: 10px;
+  }
+}

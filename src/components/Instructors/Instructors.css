@@ -1,0 +1,860 @@
+/* 🔷 Base */
+/* 
+.instructor2-page {
+  width: 100%;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+} */
+
+
+ /* =============== Heading ==================*/
+
+/* 
+.instructor-heading2 {
+  text-align: center;
+  margin: 60px 0 115px;
+}
+
+.instructor-heading2 h2 {
+  color: gray;
+    font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.instructor-heading2 p {
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 58px;
+    color: black;
+} */
+
+
+
+
+/*  ============================  Grid  =============================== */
+/* 
+.instructor2-grid {
+  width: 90%;
+  margin: 80px auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.instructor2-item {
+  text-align: center;
+}
+
+.instructor2-img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.instructor2-img-box img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+
+.instructor2-item h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.role {
+  color: gray;
+  font-size: 15px;
+  margin-top: -20px;
+} */
+
+/* ================================= */
+/* 🔥 SHARE ICON SYSTEM */
+/* ================================= */
+/* 
+.instructor2-share {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.instructor2-share {
+  z-index: 5;
+}
+
+.instructor2-share > i {
+  width: 45px;
+  height: 45px;
+
+  background: rgba(255,255,255,0.2);
+  color: #1ab69d;
+  border: 1px solid rgba(255,255,255,0.5);  
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  border: 3px solid #1ab69d;
+
+  backdrop-filter: blur(4px);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+.instructor2-img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.instructor2-img-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 200, 120, 0.4);
+  opacity: 0;
+  transition: 0.4s ease;
+  z-index: 1;
+}
+
+
+.instructor2-share-icons {
+  position: absolute;
+    z-index: 3; 
+  top: 55px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: 0.3s;
+  
+}
+
+.instructor2-img-box:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.instructor2-img-box:hover .instructor2-share-icons {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.instructor2-img-box:hover .instructor2-share > i {
+  background: #fff;
+  color: #00c878;
+}
+
+.instructor2-share-icons i {
+  width: 40px;
+  height: 40px;
+
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  border: 4px solid rgba(233, 252, 246, 0.5);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.instructor2-share-icons i:hover {
+  background: #fff;        
+  color: #00c878;          
+  transform: scale(1.2);
+  box-shadow: 0 6px 18px rgba(0, 200, 120, 0.4);
+}
+
+.instructor2-img-box:hover .instructor2-share-icons i {
+  opacity: 1;
+  transform: translateY(0);
+
+}
+
+.instructor2-img-box:hover .instructor2-share-icons i:nth-child(1) {
+  transition-delay: 0.1s;
+}
+.instructor2-img-box:hover .instructor2-share-icons i:nth-child(2) {
+  transition-delay: 0.2s;
+}
+.instructor2-img-box:hover .instructor2-share-icons i:nth-child(3) {
+  transition-delay: 0.3s;
+}
+
+ */
+
+/* =========================
+   🔷 TABLET (1024px)
+========================= */
+/* 
+@media (max-width: 1024px) {
+  .instructor2-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .instructor-heading2 p {
+    font-size: 42px;
+  }
+
+  .instructor2-img-box img {
+    height: 320px;
+  }
+} */
+
+/* =========================
+   🔷 SMALL TABLET (768px)
+========================= */
+/* 
+@media (max-width: 768px) {
+  .instructor2-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .instructor-heading2 {
+    margin: 50px 0 120px;
+  }
+
+  .instructor-heading2 p {
+    font-size: 34px;
+  }
+
+  .instructor-heading2 h2 {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .instructor2-img-box img {
+    height: 300px;
+  }
+
+  .instructor2-share > i {
+    width: 40px;
+    height: 40px;
+  }
+
+  .instructor2-share-icons i {
+    width: 36px;
+    height: 36px;
+  }
+} */
+
+/* =========================
+   🔷 MOBILE (480px)
+========================= */
+/* 
+@media (max-width: 480px) {
+  .instructor2-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    width: 92%;
+  }
+
+  .instructor-heading2 {
+    margin: 40px 0 80px;
+  }
+
+  .instructor-heading2 p {
+    font-size: 26px;
+  }
+
+  .instructor-heading2 h2 {
+    font-size: 11px;
+  }
+
+  .instructor2-img-box img {
+    height: 280px;
+  }
+
+  .instructor2-item h1 {
+    font-size: 18px;
+  }
+
+  .role {
+    font-size: 13px;
+  }
+} */
+
+/* =========================
+   🔷 SMALL MOBILE (360px)
+========================= */
+/* 
+@media (max-width: 360px) {
+  .instructor-heading2 p {
+    font-size: 22px;
+  }
+
+  .instructor2-img-box img {
+    height: 250px;
+  }
+
+  .instructor2-share-icons {
+    top: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .instructor2-img-box:hover .instructor2-share-icons {
+    opacity: 1;
+  }
+} */
+
+
+
+/* ===================================
+   INSTRUCTOR CTA SECTION
+=================================== */
+/* 
+.instructor-cta-section {
+  width: 90%;
+  margin: 100px auto;
+  min-height: 380px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+}
+
+.instructor-cta-overlay {
+  width: 100%;
+  height: 100%;
+
+  padding: 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.instructor-cta-subtitle {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0a0a0a;
+  margin-bottom: 15px;
+}
+
+.instructor-cta-subtitle span {
+  color: #ee4a62;
+}
+
+.instructor-cta-title {
+  font-size: 32px;
+  line-height: 1.9;
+  color: #0a0a0a;
+  font-weight: 800;
+  margin-bottom: 35px;
+}
+
+.instructor-cta-button {
+  width: fit-content;
+  padding: 18px 35px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #1ab69d;   
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  margin: 0 auto;       
+  display: block;        
+}
+
+.instructor-cta-button:hover {
+  background: #149e89;
+  transform: translateY(-3px);
+}
+
+
+.instructor-cta-button .arrow {
+  margin-left: 8px;
+  transition: 0.3s;
+}
+
+.instructor-cta-button:hover .arrow {
+  transform: translateX(5px);
+}
+
+
+@media (max-width: 768px) {
+  .instructor-cta-section {
+    min-height: 320px;
+  }
+
+  .instructor-cta-overlay {
+    padding: 50px 30px;
+  }
+
+  .instructor-cta-title {
+    font-size: 42px;
+  }
+
+  .instructor-cta-subtitle {
+    font-size: 16px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .instructor-cta-section {
+    width: 94%;
+    min-height: 280px;
+  }
+
+  .instructor-cta-overlay {
+    padding: 40px 20px;
+  }
+
+  .instructor-cta-title {
+    font-size: 32px;
+  }
+
+  .instructor-cta-button {
+    padding: 14px 25px;
+    font-size: 14px;
+  }
+} */
+
+
+/* new */
+
+/* 🔷 Base */
+.eduInst2-instructor2-page {
+  width: 100%;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* =============== Heading ================== */
+
+.eduInst2-instructor-heading2 {
+  text-align: center;
+  margin: 60px 0 115px;
+}
+
+.eduInst2-instructor-heading2 h2 {
+  color: gray;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.eduInst2-instructor-heading2 p {
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 58px;
+  color: black;
+}
+
+/*  ============================  Grid  =============================== */
+
+.eduInst2-instructor2-grid {
+  width: 90%;
+  margin: 80px auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* 🔷 Item */
+.eduInst2-instructor2-item {
+  text-align: center;
+}
+
+/* 🔷 Image */
+.eduInst2-instructor2-img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.eduInst2-instructor2-img-box img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* 🔷 Name */
+.eduInst2-instructor2-item h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+/* 🔷 Role */
+.eduInst2-role {
+  color: gray;
+  font-size: 15px;
+  margin-top: 2px;
+}
+
+/* ================================= */
+/* 🔥 SHARE ICON SYSTEM */
+/* ================================= */
+
+/* Main share button */
+.eduInst2-instructor2-share {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 5;
+}
+
+.eduInst2-instructor2-share > i {
+  width: 45px;
+  height: 45px;
+
+  background: rgba(255, 255, 255, 0.2);
+  color: #1ab69d;
+  border: 3px solid #1ab69d;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  backdrop-filter: blur(4px);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Image container */
+.eduInst2-instructor2-img-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.eduInst2-instructor2-img-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 200, 120, 0.4);
+  opacity: 0;
+  transition: 0.4s ease;
+  z-index: 1;
+}
+
+/* Hidden icons */
+.eduInst2-instructor2-share-icons {
+  position: absolute;
+  z-index: 3;
+  top: 55px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: 0.3s;
+}
+
+/* hover effect */
+.eduInst2-instructor2-img-box:hover::after {
+  opacity: 1;
+}
+
+.eduInst2-instructor2-img-box:hover .eduInst2-instructor2-share-icons {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.eduInst2-instructor2-img-box:hover .eduInst2-instructor2-share > i {
+  background: #fff;
+  color: #00c878;
+}
+
+/* icons */
+.eduInst2-instructor2-share-icons i {
+  width: 40px;
+  height: 40px;
+
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  border: 4px solid rgba(233, 252, 246, 0.5);
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* hover icon */
+.eduInst2-instructor2-share-icons i:hover {
+  background: #fff;
+  color: #00c878;
+  transform: scale(1.2);
+  box-shadow: 0 6px 18px rgba(0, 200, 120, 0.4);
+}
+
+/* =========================
+ TABLET (1024px)
+========================= */
+@media (max-width: 1024px) {
+  .eduInst2-instructor2-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .eduInst2-instructor-heading2 p {
+    font-size: 42px;
+  }
+
+  .eduInst2-instructor2-img-box img {
+    height: 320px;
+  }
+}
+
+/* =========================
+ SMALL TABLET (768px)
+========================= */
+@media (max-width: 768px) {
+  .eduInst2-instructor2-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .eduInst2-instructor-heading2 {
+    margin: 50px 0 120px;
+  }
+
+  .eduInst2-instructor-heading2 p {
+    font-size: 34px;
+  }
+
+  .eduInst2-instructor-heading2 h2 {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .eduInst2-instructor2-img-box img {
+    height: 300px;
+  }
+
+  .eduInst2-instructor2-share > i {
+    width: 40px;
+    height: 40px;
+  }
+
+  .eduInst2-instructor2-share-icons i {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* =========================
+ MOBILE (480px)
+========================= */
+@media (max-width: 480px) {
+  .eduInst2-instructor2-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    width: 92%;
+  }
+
+  .eduInst2-instructor-heading2 {
+    margin: 40px 0 80px;
+  }
+
+  .eduInst2-instructor-heading2 p {
+    font-size: 26px;
+  }
+
+  .eduInst2-instructor-heading2 h2 {
+    font-size: 11px;
+  }
+
+  .eduInst2-instructor2-img-box img {
+    height: 280px;
+  }
+
+  .eduInst2-instructor2-item h1 {
+    font-size: 18px;
+  }
+
+  .eduInst2-role {
+    font-size: 13px;
+  }
+}
+
+/* =========================
+ SMALL MOBILE (360px)
+========================= */
+@media (max-width: 360px) {
+  .eduInst2-instructor-heading2 p {
+    font-size: 22px;
+  }
+
+  .eduInst2-instructor2-img-box img {
+    height: 250px;
+  }
+}
+
+
+
+/* ===================================
+INSTRUCTOR CTA SECTION (RESTORED)
+=================================== */
+.eduInst2-instructor-cta-section {
+  width: 100%;
+  margin: 100px 0;
+  min-height: 380px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 0;   /* full width feel ke liye */
+  overflow: hidden;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* ✅ center content */
+}
+
+.eduInst2-instructor-cta-overlay {
+  width: 100%;
+  height: 100%;
+
+  padding: 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;   /* ✅ center horizontally */
+  text-align: center;    /* ✅ text center */
+}
+
+.eduInst2-instructor-cta-subtitle {
+  font-size: 36px;
+  font-weight: 800;
+  color: #0a0a0a;
+  margin-bottom: 15px;
+}
+
+.eduInst2-instructor-cta-subtitle span {
+  color: #ee4a62;
+}
+
+.eduInst2-instructor-cta-title {
+  font-size: 32px;
+  line-height: 1.9;
+  color: #0a0a0a;
+  font-weight: 800;
+    text-align: center;
+  margin-bottom: 35px;
+}
+
+.eduInst2-instructor-cta-button {
+  width: fit-content;
+  padding: 18px 35px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #1ab69d;
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  margin: 0 auto;
+  display: block;
+}
+
+.eduInst2-instructor-cta-button:hover {
+  background: #149e89;
+  transform: translateY(-3px);
+}
+
+.eduInst2-instructor-cta-button .arrow {
+  margin-left: 8px;
+  transition: 0.3s;
+}
+
+.eduInst2-instructor-cta-button:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .eduInst2-instructor-cta-section {
+    min-height: 320px;
+  }
+
+  .eduInst2-instructor-cta-overlay {
+    padding: 50px 30px;
+  }
+
+  .eduInst2-instructor-cta-title {
+    font-size: 42px;
+  }
+
+  .eduInst2-instructor-cta-subtitle {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .eduInst2-instructor-cta-section {
+    width: 94%;
+    min-height: 280px;
+  }
+
+  .eduInst2-instructor-cta-overlay {
+    padding: 40px 20px;
+  }
+
+  .eduInst2-instructor-cta-title {
+    font-size: 32px;
+  }
+
+  .eduInst2-instructor-cta-button {
+    padding: 14px 25px;
+    font-size: 14px;
+  }
+}

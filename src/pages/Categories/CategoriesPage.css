@@ -1,0 +1,222 @@
+/* ===========================
+   PAGE
+=========================== */
+
+.categories-page {
+  max-width: 1400px;
+  margin: auto;
+  padding: 60px 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.categories-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.categories-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.categories-subtitle {
+  color: #6b7280;
+  font-size: 17px;
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.categories-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 20px;
+}
+
+/* CategoryCard hover */
+
+.categories-grid .category-card {
+  transition: all 0.35s ease;
+}
+
+.categories-grid .category-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-footer {
+  margin-top: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+}
+
+.course-footer h4 {
+  margin: 0;
+
+  color: #16a34a;
+  font-size: 28px;
+  font-weight: 700;
+
+  text-align: center;
+}
+
+.details-btn {
+  border: none;
+
+  width: 100%;
+  max-width: 220px;
+
+  padding: 12px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #16a34a,
+    #22c55e
+  );
+
+  color: white;
+
+  border-radius: 50px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.details-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px
+    rgba(22, 163, 74, 0.35);
+}
+
+.details-btn:active {
+  transform: scale(0.98);
+}
+
+/* ===========================
+   PAGINATION
+=========================== */
+
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 60px;
+}
+
+.page-number,
+.pagination-arrow {
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: white;
+  color: #111827;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+
+  transition: all .3s ease;
+}
+
+.page-number:hover,
+.pagination-arrow:hover {
+  background: #16a34a;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.active-page {
+  background: #16a34a;
+  color: white;
+
+  box-shadow:
+    0 10px 25px rgba(22,163,74,.35);
+}
+
+.pagination-arrow:disabled {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 1024px) {
+
+  .categories-title {
+    font-size: 34px;
+  }
+
+  .categories-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .categories-page {
+    padding: 30px 15px;
+  }
+
+  .categories-title {
+    font-size: 28px;
+  }
+
+  .categories-subtitle {
+    font-size: 15px;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .pagination-container {
+    flex-wrap: wrap;
+  }
+
+  .page-number,
+  .pagination-arrow {
+    width: 42px;
+    height: 42px;
+  }
+}

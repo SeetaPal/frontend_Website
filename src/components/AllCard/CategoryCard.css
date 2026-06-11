@@ -1,0 +1,102 @@
+.category-card {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE SECTION */
+.card-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.category-card:hover .card-image img {
+  transform: scale(1.08);
+}
+
+/* BADGE (NEW PRO FEATURE) */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 11px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* BODY */
+.card-body {
+  padding: 14px;
+}
+
+/* TITLE */
+.card-body h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+/* DESCRIPTION */
+.card-body p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.4;
+  height: 38px;
+  overflow: hidden;
+}
+
+/* META INFO */
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 10px;
+  color: #555;
+}
+
+/* PRICE */
+.price {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #16a34a;
+}
+
+/* BUTTON */
+.card-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-btn:hover {
+  opacity: 0.9;
+}

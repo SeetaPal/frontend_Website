@@ -1,0 +1,343 @@
+/* .category-section {
+  padding: 60px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+
+
+
+.category-card {
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+}
+
+.icon-box {
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 5px;
+  transition: 0.3s;
+}
+
+.content p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  transition: 0.3s;
+}
+
+
+.c1 {
+  background: #eafaf6;
+  color: #1ab69d;
+}
+
+.c2 {
+  background: #fff0f3;
+  color: #ff4d6d;
+}
+
+.c3 {
+  background: #e9fff1;
+  color: #2ecc71;
+}
+
+.c4 {
+  background: #fff7e6;
+  color: #f39c12;
+}
+
+.c5 {
+  background: #f3f0ff;
+  color: #7b61ff;
+}
+
+.c6 {
+  background: #ffeaf5;
+  color: #ff2d95;
+}
+
+.c7 {
+  background: #eef1ff;
+  color: #4c6fff;
+}
+
+.c8 {
+  background: #fff3ea;
+  color: #ff7a00;
+}
+
+.c9 {
+  background: #eaf6ff;
+  color: #00a8ff;
+}
+
+
+.c1:hover {
+  background: #1ab69d;
+}
+
+.c2:hover {
+  background: #ff4d6d;
+}
+
+.c3:hover {
+  background: #2ecc71;
+}
+
+.c4:hover {
+  background: #f39c12;
+}
+
+.c5:hover {
+  background: #7b61ff;
+}
+
+.c6:hover {
+  background: #ff2d95;
+}
+
+.c7:hover {
+  background: #4c6fff;
+}
+
+.c8:hover {
+  background: #ff7a00;
+}
+
+.c9:hover {
+  background: #00a8ff;
+}
+
+
+.category-card:hover,
+.category-card:hover h3,
+.category-card:hover p,
+.category-card:hover .icon-box {
+  color: #fff;
+}
+
+
+@media (max-width: 992px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .category-card {
+    padding: 18px;
+  }
+
+  .icon-box {
+    font-size: 28px;
+  }
+} */
+
+
+/* new */
+
+
+/* SECTION */
+.ebCat-section {
+  padding: 60px 0;
+}
+
+/* TITLE */
+.ebCat-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* SUBTITLE */
+.ebCat-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.ebCat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.ebCat-card {
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* HOVER BASE */
+.ebCat-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ICON */
+.ebCat-icon-box {
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+/* CONTENT */
+.ebCat-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.ebCat-content p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* ========================= */
+/* CATEGORY COLORS (NORMAL) */
+/* ========================= */
+
+.ebCat-c1 { background: #eafaf6; color: #1ab69d; }
+.ebCat-c2 { background: #fff0f3; color: #ff4d6d; }
+.ebCat-c3 { background: #e9fff1; color: #2ecc71; }
+.ebCat-c4 { background: #fff7e6; color: #f39c12; }
+.ebCat-c5 { background: #f3f0ff; color: #7b61ff; }
+.ebCat-c6 { background: #ffeaf5; color: #ff2d95; }
+.ebCat-c7 { background: #eef1ff; color: #4c6fff; }
+.ebCat-c8 { background: #fff3ea; color: #ff7a00; }
+.ebCat-c9 { background: #eaf6ff; color: #00a8ff; }
+
+/* ========================= */
+/* HOVER STATES (FIXED SAFE) */
+/* ========================= */
+
+.ebCat-c1:hover { background: #1ab69d; }
+.ebCat-c2:hover { background: #ff4d6d; }
+.ebCat-c3:hover { background: #2ecc71; }
+.ebCat-c4:hover { background: #f39c12; }
+.ebCat-c5:hover { background: #7b61ff; }
+.ebCat-c6:hover { background: #ff2d95; }
+.ebCat-c7:hover { background: #4c6fff; }
+.ebCat-c8:hover { background: #ff7a00; }
+.ebCat-c9:hover { background: #00a8ff; }
+
+/* TEXT WHITE ON HOVER */
+.ebCat-card:hover,
+.ebCat-card:hover h3,
+.ebCat-card:hover p,
+.ebCat-card:hover .ebCat-icon-box {
+  color: #fff;
+}
+
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+/* Large tablets */
+@media (max-width: 1024px) {
+  .ebCat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ebCat-title {
+    font-size: 28px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .ebCat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ebCat-title {
+    font-size: 26px;
+  }
+
+  .ebCat-card {
+    padding: 16px;
+  }
+
+  .ebCat-icon-box {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .ebCat-title {
+    font-size: 22px;
+  }
+
+  .ebCat-subtitle {
+    font-size: 14px;
+  }
+
+  .ebCat-card {
+    padding: 14px;
+    gap: 10px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+  .ebCat-title {
+    font-size: 20px;
+  }
+
+  .ebCat-icon-box {
+    font-size: 24px;
+  }
+}

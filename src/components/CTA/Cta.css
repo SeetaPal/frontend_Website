@@ -1,0 +1,322 @@
+/* 
+.cta-section {
+  position: relative;
+  padding: 37px  0;
+  overflow: hidden;
+}
+
+.cta-container {
+  width: 62%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.cta-wrapper {
+  position: relative;
+  overflow: hidden;
+
+  width: 100%;
+  min-height: 180px;
+
+  padding: 35px 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #46b99f;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 12px;
+}
+
+.cta-item {
+  flex: 1;
+}
+
+.cta-item h5 {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.cta-item h3 {
+  margin: 0;
+}
+
+.cta-item h3 a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.cta-item h3 a:hover {
+  color: #ffd34e;
+}
+
+
+
+.cta-center {
+  width: 90px;
+  height: 90px;
+  min-width: 90px;
+
+  border-radius: 50%;
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 30px;
+}
+
+.cta-center span {
+  color: #46b99f;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+.cta-inner-shape {
+  position: absolute;
+  pointer-events: none;
+}
+
+.shape-top {
+  top: 18px;
+  left: 30px;
+  width: 42px;
+}
+
+.shape-left {
+  top: 70px;
+  left: 60px;
+  width: 28px;
+}
+
+.shape-bottom {
+  right: 35px;
+  bottom: 25px;
+  width: 65px;
+}
+
+
+
+
+@media (max-width: 991px) {
+  .cta-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 50px 30px;
+  }
+
+  .cta-center {
+    margin: 0;
+    width: 90px;
+    height: 90px;
+    min-width: 90px;
+  }
+
+  .cta-item h3 a {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .cta-section {
+    padding: 80px 15px;
+  }
+
+  .cta-wrapper {
+    padding: 40px 20px;
+  }
+
+  .cta-item h5 {
+    font-size: 15px;
+  }
+
+  .cta-item h3 a {
+    font-size: 22px;
+  }
+
+  .cta-center {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+  }
+
+  .cta-center span {
+    font-size: 22px;
+  }
+}  */
+
+
+/* new */
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.eduCta-cta-section {
+  position: relative;
+  padding: 37px 0;
+  overflow: hidden;
+}
+
+/* container (if you use it elsewhere you can ignore) */
+
+.eduCta-cta-wrapper {
+  position: relative;
+  overflow: hidden;
+
+  width: 55%;          /* ✅ 50% width */
+  min-height: 180px;
+
+  margin: 0 auto;      /* ✅ center align */
+
+  padding: 35px 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #46b99f;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 12px;
+}
+
+/* ITEMS */
+
+.eduCta-cta-item {
+  flex: 1;
+}
+
+.eduCta-cta-item h5 {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.eduCta-cta-item h3 {
+  margin: 0;
+}
+
+.eduCta-cta-item h3 a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.eduCta-cta-item h3 a:hover {
+  color: #ffd34e;
+}
+
+/* CENTER */
+
+.eduCta-cta-center {
+  width: 90px;
+  height: 90px;
+  min-width: 90px;
+
+  border-radius: 50%;
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 30px;
+}
+
+.eduCta-cta-center span {
+  color: #46b99f;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* SHAPES */
+
+.eduCta-cta-inner-shape {
+  position: absolute;
+  pointer-events: none;
+}
+
+.eduCta-shape-top {
+  top: 18px;
+  left: 30px;
+  width: 42px;
+}
+
+.eduCta-shape-left {
+  top: 70px;
+  left: 60px;
+  width: 28px;
+}
+
+.eduCta-shape-bottom {
+  right: 35px;
+  bottom: 25px;
+  width: 65px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+  .eduCta-cta-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 50px 30px;
+  }
+
+  .eduCta-cta-center {
+    margin: 0;
+  }
+
+  .eduCta-cta-item h3 a {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .eduCta-cta-section {
+    padding: 80px 15px;
+  }
+
+  .eduCta-cta-wrapper {
+    padding: 40px 20px;
+  }
+
+  .eduCta-cta-item h5 {
+    font-size: 15px;
+  }
+
+  .eduCta-cta-item h3 a {
+    font-size: 22px;
+  }
+
+  .eduCta-cta-center {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+  }
+
+  .eduCta-cta-center span {
+    font-size: 22px;
+  }
+}

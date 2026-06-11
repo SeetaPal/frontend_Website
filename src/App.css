@@ -1,0 +1,371 @@
+
+/* ===== COMMON BANNER ===== */
+/* 
+.banner {
+  width: 100%;
+  height: 340px;
+  background: linear-gradient(135deg, #eef7ff, #e6fff5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+
+.bannerContent {
+  z-index: 2;
+}
+
+.bannerContent h1 {
+  font-size: 70px;
+  font-weight: 900;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.breadcrumb {
+  font-size: 16px;
+  color: #64748b;
+}
+
+.home {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home:hover {
+  color: #22c55e;
+}
+
+.active {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.sep {
+  margin: 0 8px;
+} */
+
+/* SHAPES */
+
+/* .shapeLeft {
+  position: absolute;
+  left: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100px;
+  opacity: 0.6;
+  animation: float 4s ease-in-out infinite;
+}
+
+.shapeRight {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 110px;
+  opacity: 0.6;
+}
+
+@keyframes float {
+  0% { transform: translateY(-50%) translateY(0); }
+  50% { transform: translateY(-50%) translateY(-15px); }
+  100% { transform: translateY(-50%) translateY(0); }
+} */
+
+
+/* ================= RESPONSIVE ================= */
+/* 
+@media (max-width: 480px) {
+
+  .banner {
+    height: 200px;
+    padding: 0 15px;
+  }
+
+  .bannerContent h1 {
+    font-size: 26px;
+  }
+
+  .breadcrumb {
+    font-size: 13px;
+  }
+
+  .shapeLeft {
+    width: 60px;
+    left: 10px;
+  }
+
+  .shapeRight {
+    width: 65px;
+    right: 10px;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .banner {
+    height: 240px;
+    padding: 0 20px;
+  }
+
+  .bannerContent h1 {
+    font-size: 32px;
+  }
+
+  .breadcrumb {
+    font-size: 14px;
+  }
+
+  .shapeLeft {
+    width: 70px;
+  }
+
+  .shapeRight {
+    width: 75px;
+  }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .banner {
+    height: 280px;
+  }
+
+  .bannerContent h1 {
+    font-size: 48px;
+  }
+
+  .shapeLeft {
+    width: 85px;
+  }
+
+  .shapeRight {
+    width: 90px;
+  }
+}
+
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+
+  .bannerContent h1 {
+    font-size: 60px;
+  }
+}
+
+
+@media (min-width: 1441px) {
+
+  .banner {
+    height: 380px;
+  }
+
+  .bannerContent h1 {
+    font-size: 80px;
+  }
+} */
+
+/* new css Banner */
+
+/* ================= COMMON BANNER ================= */
+
+.commonBanner {
+  height: 320px;
+  background: linear-gradient(135deg, #eef7ff, #e6fff5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.commonBanner_shapeLeft {
+  position: absolute;
+  left: 30px;
+  top: 50%;
+  width: 90px;
+  opacity: 0.5;
+  transform: translateY(-50%);
+}
+
+.commonBanner_shapeRight {
+  position: absolute;
+  right: 130px;
+  top: 50%;
+  width: 100px;
+  opacity: 0.5;
+}
+
+.commonBanner_shapeCircle {
+  position: absolute;
+  right: -124px;
+  top: 15px;
+  width: 197px;
+  height: 63%;
+}
+
+.commonBanner_content {
+  position: relative;
+  z-index: 2;
+}
+
+.commonBanner_content h1 {
+  font-size: 56px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.commonBanner_breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.commonBanner_breadcrumb a {
+  text-decoration: none;
+  color: #64748b;
+  transition: all 0.3s ease;
+}
+
+.commonBanner_breadcrumb a:hover {
+  color: #22c55e;
+}
+
+.commonBanner_breadcrumb .separator {
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.commonBanner_breadcrumb .current {
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .commonBanner {
+    height: 280px;
+  }
+
+  .commonBanner_content h1 {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .commonBanner {
+    height: 220px;
+    padding: 0 15px;
+  }
+
+  .commonBanner_content h1 {
+    font-size: 30px;
+  }
+
+  .commonBanner_breadcrumb {
+    font-size: 15px;
+  }
+
+  .commonBanner_shapeLeft,
+  .commonBanner_shapeRight {
+    width: 60px;
+  }
+
+  .commonBanner_shapeCircle {
+    width: 120px;
+    right: -60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .commonBanner_content h1 {
+    font-size: 24px;
+  }
+
+  .commonBanner_shapeLeft,
+  .commonBanner_shapeRight {
+    display: none;
+  }
+
+  .commonBanner_shapeCircle {
+    width: 90px;
+    right: -40px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .commonBanner_breadcrumb {
+    font-size: 14px;
+    gap: 4px;
+    padding: 0 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .commonBanner_breadcrumb {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+}
+
+/* =========================  Course Instructors ======================== */
+
+.heading-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.heading-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.heading-underline::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -36px;   /* thoda niche shift */
+  transform: translateX(-50%);
+
+  width: 180px;    /* 👈 size bada */
+  height: 35px;
+
+  border-top: 6px solid #00c878;   /* 👈 bottom ki jagah TOP use karo */
+  border-radius: 50%;
+  
+}
+
+
+@media (max-width: 768px) {
+  .heading-underline::after {
+    width: 140px;
+    height: 30px;
+    bottom: -25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading-underline::after {
+    width: 110px;
+    height: 25px;
+    bottom: -20px;
+  }
+}
+
+
+
+
+
